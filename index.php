@@ -1,26 +1,17 @@
-<html>
-    <head>
-        <title>My Login Page</title>
-    </head>
-    <body>
-        
-        <div>
-            <form action="login.php" method="get">
-                <label>Login Form</label>
-                <br>
-                <input name="uname" placeholder="USERNAME" type="text"/>
-                <input name="pwd" placeholder="PASSWORD" type="password"/>
-                <input type="submit"/>
-            </form>
-        </div>
-        <br>
+<?php
+/**
+ * Front to the WordPress application. This file doesn't do anything, but loads
+ * wp-blog-header.php which does and tells WordPress to load the theme.
+ *
+ * @package WordPress
+ */
 
-        <?php
-        if (!empty($_GET['error'])) {
-            echo "Wrong Username or password";
-        }
+/**
+ * Tells WordPress to load the WordPress theme and output it.
+ *
+ * @var bool
+ */
+define( 'WP_USE_THEMES', true );
 
-        ?>
-
-    </body>
-</html>
+/** Loads the WordPress Environment and Template */
+require __DIR__ . '/wp-blog-header.php';
