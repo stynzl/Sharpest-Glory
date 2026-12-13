@@ -1,0 +1,5 @@
+2026-11-27T04:42:28+00:00 WARNING Email "admin_payment_gateway_enabled" failed to send: Could not instantiate mail function. CONTEXT: {"email_type":"admin_payment_gateway_enabled","status":"failed","recipient":"Ruxus","WC_Gateway_COD":null}
+2026-11-27T04:42:32+00:00 WARNING Email "admin_payment_gateway_enabled" failed to send: Could not instantiate mail function. CONTEXT: {"email_type":"admin_payment_gateway_enabled","status":"failed","recipient":"Ruxus","WC_Gateway_Cheque":null}
+2026-11-27T04:42:38+00:00 WARNING Email "admin_payment_gateway_enabled" failed to send: Could not instantiate mail function. CONTEXT: {"email_type":"admin_payment_gateway_enabled","status":"failed","recipient":"Ruxus","WC_Gateway_BACS":null}
+2026-11-27T04:45:06+00:00 WARNING Email "new_order" for order #1742 failed to send: Could not instantiate mail function. CONTEXT: {"email_type":"new_order","status":"failed","recipient":"Ruxus","order":1742}
+2026-11-27T04:45:08+00:00 WARNING Email "customer_processing_order" for order #1742 failed to send: Could not instantiate mail function. CONTEXT: {"email_type":"customer_processing_order","status":"failed","recipient":"BabyBoo22","order":1742}
